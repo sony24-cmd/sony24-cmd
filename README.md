@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Mangamudi Sony Harshitha<br><br>🔭 I’m currently working on  <br>Building AI-powered and full-stack web applications, including AgroAI — a smart farming assistant for real-world agricultural solutions.<br><br>🤝 I’m looking to collaborate on  <br>Impact-driven projects in AI, web development, and scalable backend systems.<br><br>🆘 I’m looking for help with  <br>System design, production-level backend architecture, and optimizing machine learning models.<br><br>💬 Ask me about  <br>Python, Flask, REST APIs, and developing complete web applications from scratch.<br><br>⚡ Fun fact  <br>I love transforming ideas into real applications that solve real-world problems — especially in tech and agriculture 🌱
+👋 Hi, I’m Mangamudi Sony Harshitha<br><br>🔭 I’m currently working on  <br>Building AI-powered and full-stack web applications.<br><br>🤝 I’m looking to collaborate on  <br>Impact-driven projects in AI, web development, and scalable backend systems.<br><br>🆘 I’m looking for help with  <br>System design, production-level backend architecture, and optimizing machine learning models.<br><br>💬 Ask me about  <br>Python, Flask, REST APIs, and developing complete web applications from scratch.<br><br>⚡ Fun fact  <br>I love transforming ideas into real applications that solve real-world problems.
 
 
 # 💻 Tech Stack:
